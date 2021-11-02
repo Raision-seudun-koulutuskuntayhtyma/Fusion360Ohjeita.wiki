@@ -33,3 +33,5 @@ Avaa kirjaston valinta (1)
 ![Valintaikkuna](https://github.com/Raision-seudun-koulutuskuntayhtyma/Fusion360Ohjeita/blob/main/docs/pics/PostProcess3.png)
 
 Valitse kirjastoksi `Local` (1) ja valitse oikea tiedosto (2). Jos sitä ei ole vielä asennettu, tuonnin voi käynnistää myös tässä vaiheessa (3).
+
+> :warning: Fusion 360 muuttuu päivitysten myötä. Vanhemmissa versioissa näkyy erilainen ikkuna, kun jälkikäsittelytiedostoa otetaan käyttöön. Vanhemmissa versioissa valitaan kirjastoksi käyttäjän kirjasto (User Library).
