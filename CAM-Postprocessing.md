@@ -19,4 +19,10 @@ Jälkikäsittelyä varten tiedosto otetaan käyttöön seuraavasti:
 . 
 Valitaan `Actions`-ryhmästä (1) `Post process` (2). Jos näytöllä on tarpeeksi tilaa, toiminnon voi valita myös suoraan (3).
 
+![Jälkikäsittelijän valinta](https://github.com/Raision-seudun-koulutuskuntayhtyma/Fusion360Ohjeita/blob/main/docs/pics/PostProcess2.png)
+
+Avaa kirjaston valinta (1)
+
+![Valintaikkuna](https://github.com/Raision-seudun-koulutuskuntayhtyma/Fusion360Ohjeita/blob/main/docs/pics/PostProcess3.png)
+
 
