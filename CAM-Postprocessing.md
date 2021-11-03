@@ -18,7 +18,7 @@ Valitse `cps`-tiedosto (1) ja paina `Avaa` (2).
 
 ## Jälikäsittelytiedoston käyttöönotto
 
-Jälkikäsittelytiedostoa voidaan käyttää yhdessä geneeristen jyrsin- tai muiden koneiden kanssa. Jos käytössä oleva kone on jo luotu ohjelmaan, sitä ei tarvitse ottaa erikseen käyttöön, vaan se on osa koneen konfiguraatiota. Jälkikäsittelijän lisääminen työstökonekirjastossa olevaan koneeseen on kuvattu koneistusasetusten yhteydessä, ks. [ohje](https://github.com/Raision-seudun-koulutuskuntayhtyma/Fusion360Ohjeita/wiki/Machine-Settings#koneasetusten-luominen-ja-muokkaaminen)
+Jälkikäsittelytiedostoa voidaan käyttää yhdessä geneeristen jyrsin- tai muiden koneiden kanssa. Jos käytössä oleva kone on jo luotu ohjelmaan, sitä ei tarvitse ottaa erikseen käyttöön, vaan se on osa koneen konfiguraatiota. Jälkikäsittelijän lisääminen työstökonekirjastossa olevaan koneeseen on kuvattu koneistusasetusten yhteydessä, ks. [ohje](https://github.com/Raision-seudun-koulutuskuntayhtyma/Fusion360Ohjeita/wiki/Machine-Settings#j%C3%A4lkik%C3%A4sittelij%C3%A4n-valinta)
 
 ![Laitteen sisältämä jälkikäsittelijä](https://github.com/Raision-seudun-koulutuskuntayhtyma/Fusion360Ohjeita/blob/main/docs/pics/Jovalittu.png)
 
