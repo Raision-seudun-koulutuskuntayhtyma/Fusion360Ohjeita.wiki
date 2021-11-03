@@ -15,4 +15,6 @@ Avautuvasta dialogi-ikkunasta valitaan paikallisessa koneessa (1) oleva `FabLabC
 
 Jälkikäsittelijän tiedoston asentaminen on kuvattu [tarkemmin täällä](https://github.com/Raision-seudun-koulutuskuntayhtyma/Fusion360Ohjeita/wiki/CAM-Postprocessing#j%C3%A4lkik%C3%A4sittelytiedoston-lis%C3%A4%C3%A4minen).
 
-Kun jälkikäsittelytiedosto on liitetty koneeseen, sitä ei enää tarvitse erikseen valita jyrsinratojen simuloinnin jälkeen. Riittää, kun valitsee 
+Kun jälkikäsittelytiedosto on liitetty koneeseen, sitä ei enää tarvitse erikseen valita jyrsinratojen simuloinnin jälkeen. Riittää, kun valitsee `Setup`-dialogissa oikean koneen:
+
+![Setup-dialogi](https://github.com/Raision-seudun-koulutuskuntayhtyma/Fusion360Ohjeita/blob/main/docs/pics/SetUp.png)
