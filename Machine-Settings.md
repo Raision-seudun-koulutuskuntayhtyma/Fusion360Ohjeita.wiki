@@ -26,3 +26,8 @@ Kun jälkikäsittelytiedosto on liitetty koneeseen, sitä ei enää tarvitse eri
 
 ### Ulottuvuuksien ja liikeratojen asetukset
 Koneasetusten ehkä tärkein tehtävä on ohjata työkaluratojen luontia ja simulaatioita. Kun tiedot on syötetty, ohjelma osaa varoittaa laitteen mitat tai kapasiteetin ylittävistä malleista tai asetuksista. Osa koneen tiedoista on yleisluontoisia, eikä niitä käytetä varsinaisten liikeratojen luomiseen. Kappaleen kokoa, jyrsimen kierrosnopeutta tai akseleiden moottoreiden nopeuksia koskevat asetukset sen sijaan vaikuttavat työkaluratojen muodostamiseen.
+
+#### Ulkomitat
+`Dimensions`-sivun mitat eli ns. `Envelope`-asetukset kertovat koneen työstöalueen ulkomitat. Nämä ovat yleisluontoisia tietoja, joita ei käytetä työkaluratojen laskennassa ja simulaatioissa.
+
+![Ulkomitat](https://github.com/Raision-seudun-koulutuskuntayhtyma/Fusion360Ohjeita/blob/main/docs/pics/Envelope.png)
