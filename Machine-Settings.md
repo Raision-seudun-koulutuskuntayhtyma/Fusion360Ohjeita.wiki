@@ -5,4 +5,10 @@ Ennen koneistuksen aloittamista tehdään koneen asetukset. Seuraavassa kuvassa 
 
 Käyttäjän luomat koneasetukset löytyvät `Local`-kirjastosta (1). Käytössä oleva kone valitaan luetteloikkunasta (2). Koneeseen liittyviä asetuksia luodaan, viedään, tuodaan, muokataan tai poistetaan painikevalikon (3) avulla. Ainoastaan `Local`-kirjaston koneita voi muokata. Koneen perustiedot näkyvät `Info`-ruudussa (4).
 
-Uuden koneen lisääminen `Local`-kirjastoon on helpointa luomalla olemassa olevasta `Fusion 360`-kirjaston geneerisestä konetiedostosta kopio `Export`- tai `Copy`-toiminnolla. FabLab:n jyrsin on 3-akselinen ja sitä vastaava geneerinen malli on `Autodesk Generic 3 axis`.
+Uuden koneen lisääminen `Local`-kirjastoon on helpointa luomalla olemassa olevasta `Fusion 360`-kirjaston geneerisestä konetiedostosta kopio `Export`- tai `Copy`-toiminnolla. FabLab:n jyrsin on 3-akselinen ja sitä vastaava geneerinen malli on `Autodesk Generic 3 axis`. Jotta kone toimisi oikein, sen tiedot on syötettävä geneerisen koneen tietojen tilalle. Lisäksi tarvitaan jälkikäsittelytiedosto `post processor` (1), jotta ohjelma kykenee tuottamaan jyrsinvalmistajan ohjelmiston kanssa yhteensopivaa G-koodia. 
+
+![Jälkikäsittelijän lisääminen](https://github.com/Raision-seudun-koulutuskuntayhtyma/Fusion360Ohjeita/blob/main/docs/pics/Postbutton.png)
+
+Avautuvasta dialogi-ikkunasta valitaan paikallisessa koneessa (1) oleva `cps`-tiedosto (2) ja painetaan `Select`-painiketta:
+
+![Valinta](https://github.com/Raision-seudun-koulutuskuntayhtyma/Fusion360Ohjeita/blob/main/docs/pics/PostSelect.png)
