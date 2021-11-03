@@ -18,7 +18,12 @@ Valitse `cps`-tiedosto (1) ja paina `Avaa` (2).
 
 ## Jälikäsittelytiedoston käyttöönotto
 
-Jälkikäsittelyä varten tiedosto otetaan käyttöön seuraavasti:
+Jälkikäsittelytiedostoa voidaan käyttää yhdessä geneeristen jyrsin- tai muiden koneiden kanssa. Jos käytössä oleva kone on jo luotu ohjelmaan, sitä ei tarvitse ottaa erikseen käyttöön, vaan se on osa koneen konfiguraatiota. Jälkikäsittelijän lisääminen työstökonekirjaston koneeseen on kuvattu 
+
+![Laitteen sisältämä jälkikäsittelijä](https://github.com/Raision-seudun-koulutuskuntayhtyma/Fusion360Ohjeita/blob/main/docs/pics/Jovalittu.png)
+
+### Geneerinen työstökone
+Geneeristä konetta käytettäessä jälkikäsittelytiedosto otetaan käyttöön seuraavasti:
 
 ![Actions-valikko](https://github.com/Raision-seudun-koulutuskuntayhtyma/Fusion360Ohjeita/blob/main/docs/pics/PostProcess.png)
 . 
@@ -33,5 +38,7 @@ Avaa kirjaston valinta (1)
 ![Valintaikkuna](https://github.com/Raision-seudun-koulutuskuntayhtyma/Fusion360Ohjeita/blob/main/docs/pics/PostProcess3.png)
 
 Valitse kirjastoksi `Local` (1) ja valitse oikea tiedosto (2). Jos sitä ei ole vielä asennettu, tuonnin voi käynnistää myös tässä vaiheessa (3).
+
+> :warning: Jos käytät valmiiksi määriteltyä konetta `Machine library`-asetuksin, siellä on jo jälkikäsittelyn ohjaus. Älä valitse näissä tilanteissa enää toista jälkikäsittelijää!
 
 > :warning: Fusion 360 muuttuu päivitysten myötä. Vanhemmissa versioissa näkyy erilainen ikkuna, kun jälkikäsittelytiedostoa otetaan käyttöön. Vanhemmissa versioissa valitaan kirjastoksi käyttäjän kirjasto (User Library).
