@@ -9,6 +9,8 @@ Uuden koneen lisääminen `Local`-kirjastoon on helpointa luomalla olemassa olev
 
 ![Jälkikäsittelijän lisääminen](https://github.com/Raision-seudun-koulutuskuntayhtyma/Fusion360Ohjeita/blob/main/docs/pics/Postbutton.png)
 
-Avautuvasta dialogi-ikkunasta valitaan paikallisessa koneessa (1) oleva `cps`-tiedosto (2) ja painetaan `Select`-painiketta:
+Avautuvasta dialogi-ikkunasta valitaan paikallisessa koneessa (1) oleva `FabLabCNC.cps`-tiedosto (2) ja painetaan `Select`-painiketta:
 
 ![Valinta](https://github.com/Raision-seudun-koulutuskuntayhtyma/Fusion360Ohjeita/blob/main/docs/pics/PostSelect.png)
+
+Jälkikäsittelijän tiedoston asentaminen on kuvattu 
