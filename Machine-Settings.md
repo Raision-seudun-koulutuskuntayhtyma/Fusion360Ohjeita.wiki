@@ -7,7 +7,10 @@ Käyttäjän luomat koneasetukset löytyvät `Local`-kirjastosta (1). Käytöss�
 
 ## Koneasetusten luominen ja muokkaaminen
 
-Uuden koneen lisääminen `Local`-kirjastoon on helpointa luomalla olemassa olevasta `Fusion 360`-kirjaston geneerisestä konetiedostosta kopio `Export`- tai `Copy`-toiminnolla. FabLab:n jyrsin on 3-akselinen ja sitä vastaava geneerinen malli on `Autodesk Generic 3 axis`. Jotta kone toimisi oikein, sen tiedot on syötettävä geneerisen koneen tietojen tilalle. Lisäksi tarvitaan jälkikäsittelytiedosto `post processor` (1), jotta ohjelma kykenee tuottamaan jyrsinvalmistajan ohjelmiston kanssa yhteensopivaa G-koodia. 
+Uuden koneen lisääminen `Local`-kirjastoon on helpointa luomalla olemassa olevasta `Fusion 360`-kirjaston geneerisestä konetiedostosta kopio `Export`- tai `Copy`-toiminnolla. FabLab:n jyrsin on 3-akselinen ja sitä vastaava geneerinen malli on `Autodesk Generic 3 axis`.
+
+### Jälkikäsittelijän valinta
+Jotta kone toimisi oikein, sen tiedot on syötettävä geneerisen koneen tietojen tilalle. Lisäksi tarvitaan jälkikäsittelytiedosto `post processor` (1), jotta ohjelma kykenee tuottamaan jyrsinvalmistajan ohjelmiston kanssa yhteensopivaa G-koodia. 
 
 ![Jälkikäsittelijän lisääminen](https://github.com/Raision-seudun-koulutuskuntayhtyma/Fusion360Ohjeita/blob/main/docs/pics/Postbutton.png)
 
@@ -20,3 +23,5 @@ Jälkikäsittelijän tiedoston asentaminen on kuvattu [tarkemmin täällä](http
 Kun jälkikäsittelytiedosto on liitetty koneeseen, sitä ei enää tarvitse erikseen valita jyrsinratojen simuloinnin jälkeen. Riittää, kun valitsee `Setup`-dialogissa oikean koneen (1):
 
 ![Setup-dialogi](https://github.com/Raision-seudun-koulutuskuntayhtyma/Fusion360Ohjeita/blob/main/docs/pics/SetUp.png)
+
+### Ulottuvuuksien ja liikeratojen asetukset
