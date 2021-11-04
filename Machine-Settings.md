@@ -36,7 +36,7 @@ Koneasetusten ehkä tärkein tehtävä on ohjata työkaluratojen luontia ja simu
 #### Ulkomitat
 `Dimensions`-sivun mitat eli ns. `Envelope`-asetukset kertovat koneen työstöalueen ulkomitat. Nämä ovat yleisluontoisia tietoja, joita ei käytetä työkaluratojen laskennassa ja simulaatioissa.
 
-![Ulkomitat](https://github.com/Raision-seudun-koulutuskuntayhtyma/Fusion360Ohjeita/blob/main/docs/pics/Envelope.png)
+![Ulkomitat](https://github.com/Raision-seudun-koulutuskuntayhtyma/Fusion360Ohjeita/blob/main/docs/pics/Envelope2.png)
 
 ### Koneen toiminnot
 Koneen toiminnoissa kerrotaan, mitä koneistuksen perustoimintoja laitteella voidaan tehdä. 
