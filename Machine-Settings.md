@@ -26,6 +26,10 @@ Kun jälkikäsittelytiedosto on liitetty koneeseen, sitä ei enää tarvitse eri
 
 ### Yleistiedot koneesta
 
+Koneen yleistiedoissa kerrotaan koneen valmistaja ja mallitiedot sekä ohjaussovelluksen tiedot.
+
+![Yleistiedot koneesta](https://github.com/Raision-seudun-koulutuskuntayhtyma/Fusion360Ohjeita/blob/main/docs/pics/Description.png)
+
 ### Ulottuvuuksien ja liikeratojen asetukset
 Koneasetusten ehkä tärkein tehtävä on ohjata työkaluratojen luontia ja simulaatioita. Kun tiedot on syötetty, ohjelma osaa varoittaa laitteen mitat tai kapasiteetin ylittävistä malleista tai asetuksista. Osa koneen tiedoista on yleisluontoisia, eikä niitä käytetä varsinaisten liikeratojen luomiseen. Kappaleen kokoa, jyrsimen kierrosnopeutta tai akseleiden moottoreiden nopeuksia koskevat asetukset sen sijaan vaikuttavat työkaluratojen muodostamiseen.
 
@@ -35,7 +39,13 @@ Koneasetusten ehkä tärkein tehtävä on ohjata työkaluratojen luontia ja simu
 ![Ulkomitat](https://github.com/Raision-seudun-koulutuskuntayhtyma/Fusion360Ohjeita/blob/main/docs/pics/Envelope.png)
 
 ### Koneen toiminnot
+Koneen toiminnoissa kerrotaan, mitä koneistuksen perustoimintoja laitteella voidaan tehdä. 
+
+![Koneen toiminnot](https://github.com/Raision-seudun-koulutuskuntayhtyma/Fusion360Ohjeita/blob/main/docs/pics/Capabilities.png)
 
 ### Työkappaleen mitat
+Yksi tärkeimmistä työkaluratojen suunnitteluun vaikuttavista tiedoista on työstettävän kappaleen enimmäismitat.
+
+![Työstökappaleen mitat](https://github.com/Raision-seudun-koulutuskuntayhtyma/Fusion360Ohjeita/blob/main/docs/pics/Kappale.png)
 
 ### Liikeparametrit
