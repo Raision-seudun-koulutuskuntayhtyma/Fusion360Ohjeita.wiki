@@ -55,4 +55,7 @@ Yksi tärkeimmistä työkaluratojen suunnitteluun vaikuttavista tiedoista on ty�
 Fusion 360:ssa suunnitellun kappaleen koordinaatiston akseleiden suunnat (1) ja työstökoneen koordinaatiston akselit (2) eivät ole yhteneviä. Kone-kirjaston `Info`-ruudussa nämä näkyvät taas hieman eri tavalla: 
 
 ![Mitat konetiedoista katsottuna](https://github.com/Raision-seudun-koulutuskuntayhtyma/Fusion360Ohjeita/blob/main/docs/pics/K%C3%A4ytt%C3%B6liittym%C3%A4nMittatiedot2.png)
+
+Koneen mitat (1) ja työstökappaleen mitat (2)
+
 ### Liikeparametrit
