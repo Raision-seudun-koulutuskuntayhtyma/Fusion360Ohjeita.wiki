@@ -46,7 +46,7 @@ Koneen toiminnoissa kerrotaan, mitä koneistuksen perustoimintoja laitteella voi
 ### Työkappaleen mitat
 Yksi tärkeimmistä työkaluratojen suunnitteluun vaikuttavista tiedoista on työstettävän kappaleen enimmäismitat.
 
-![Työstökappaleen mitat](https://github.com/Raision-seudun-koulutuskuntayhtyma/Fusion360Ohjeita/blob/main/docs/pics/Kappale.png)
+![Työstökappaleen mitat](https://github.com/Raision-seudun-koulutuskuntayhtyma/Fusion360Ohjeita/blob/main/docs/pics/Kappale2.png)
 
 > :warning: Työstettävän kappaleen koordinaatit viittaavat Fusion 360:n koordinaattijärjestelmään, eivät koneen käyttämään koordinaatistoon. Kun määrittelet koneistusasetukset, muista muuttaa ohjelma käyttämään koneen koordinaatteja!
 
@@ -54,5 +54,5 @@ Yksi tärkeimmistä työkaluratojen suunnitteluun vaikuttavista tiedoista on ty�
 
 Fusion 360:ssa suunnitellun kappaleen koordinaatiston akseleiden suunnat (1) ja työstökoneen koordinaatiston akselit (2) eivät ole yhteneviä. Kone-kirjaston `Info`-ruudussa nämä näkyvät taas hieman eri tavalla: 
 
-![Mitat konetiedoista katsottuna](https://github.com/Raision-seudun-koulutuskuntayhtyma/Fusion360Ohjeita/blob/main/docs/pics/K%C3%A4ytt%C3%B6liittym%C3%A4nMittatiedot.png)
+![Mitat konetiedoista katsottuna](https://github.com/Raision-seudun-koulutuskuntayhtyma/Fusion360Ohjeita/blob/main/docs/pics/K%C3%A4ytt%C3%B6liittym%C3%A4nMittatiedot2.png)
 ### Liikeparametrit
