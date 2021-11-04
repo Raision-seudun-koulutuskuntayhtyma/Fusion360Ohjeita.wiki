@@ -48,4 +48,11 @@ Yksi tärkeimmistä työkaluratojen suunnitteluun vaikuttavista tiedoista on ty�
 
 ![Työstökappaleen mitat](https://github.com/Raision-seudun-koulutuskuntayhtyma/Fusion360Ohjeita/blob/main/docs/pics/Kappale.png)
 
+> :warning: Työstettävän kappaleen koordinaatit viittaavat Fusion 360:n koordinaattijärjestelmään, eivät koneen käyttämään koordinaatistoon. Kun määrittelet koneistusasetukset, muista muuttaa ohjelma käyttämään koneen koordinaatteja!
+
+![Ohjelman ja koneen koordinaatit](https://github.com/Raision-seudun-koulutuskuntayhtyma/Fusion360Ohjeita/blob/main/docs/pics/Eri%20koordinaatit.png)
+
+Fusion 360:ssa suunnitellun kappaleen koordinaatiston akseleiden suunnat (1) ja työstökoneen koordinaatiston akselit (2) eivät ole yhteneviä. Kone-kirjaston `Info`-ruudussa nämä näkyvät taas hieman eri tavalla: 
+
+![Mitat konetiedoista katsottuna](https://github.com/Raision-seudun-koulutuskuntayhtyma/Fusion360Ohjeita/blob/main/docs/pics/K%C3%A4ytt%C3%B6liittym%C3%A4nMittatiedot.png)
 ### Liikeparametrit
